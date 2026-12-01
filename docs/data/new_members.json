@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-23",
-  "count": 21,
+  "last_updated": "2026-12-01",
+  "count": 16,
   "new_members": [
     {
-      "id": "cgp_1df4ac0ee4",
-      "company_name": "AMELIA CONSEIL",
-      "city": "Marseille",
+      "id": "cgp_545682323a",
+      "company_name": "ROUIB'INVEST",
+      "city": "Aix-En-Provence",
       "department": "13",
       "activities": [
         "CIF"
@@ -13,29 +13,14 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
-      "phone": "+33645241195",
+      "first_seen": "2026-12-01",
+      "phone": "+33767403439",
       "email": ""
     },
     {
-      "id": "cgp_48f4943222",
-      "company_name": "GEFAC PATRIMOINE",
-      "city": "Marseille",
-      "department": "13",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33659579848",
-      "email": ""
-    },
-    {
-      "id": "cgp_713d8f7122",
-      "company_name": "ANCILE PATRIMOINE",
-      "city": "Montastruc La Conseillere",
+      "id": "cgp_f5cd73c49a",
+      "company_name": "AJ CABINET DE CONSEIL ASSURANCE ET EPARGNE",
+      "city": "Goutevernisse",
       "department": "31",
       "activities": [
         "CIF"
@@ -43,38 +28,23 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
-      "phone": "+33662200768",
+      "first_seen": "2026-12-01",
+      "phone": "+33628657292",
       "email": ""
     },
     {
-      "id": "cgp_aac585714c",
-      "company_name": "PIERRE BLANCHE OFFICE",
-      "city": "Toulouse",
-      "department": "31",
+      "id": "cgp_0eae7a7fb7",
+      "company_name": "LOUIS BENIGNI",
+      "city": "Saint-Mury-Monteymond",
+      "department": "38",
       "activities": [
         "CIF"
       ],
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
-      "phone": "+33683204697",
-      "email": ""
-    },
-    {
-      "id": "cgp_bfb061cfde",
-      "company_name": "LVCA",
-      "city": "Bordeaux",
-      "department": "33",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33661263955",
+      "first_seen": "2026-12-01",
+      "phone": "+33781938565",
       "email": ""
     },
     {
@@ -88,8 +58,23 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33679012230",
+      "email": ""
+    },
+    {
+      "id": "cgp_c40a2564c4",
+      "company_name": "OLTIMA PARTICIPATIONS",
+      "city": "Le Pouliguen",
+      "department": "44",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-01",
+      "phone": "+33632655616",
       "email": ""
     },
     {
@@ -103,7 +88,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33680598611",
       "email": ""
     },
@@ -118,8 +103,23 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33472983838",
+      "email": ""
+    },
+    {
+      "id": "cgp_0f6b2ad52a",
+      "company_name": "CERES CAPITAL",
+      "city": "Paris",
+      "department": "75",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-01",
+      "phone": "+33695262023",
       "email": ""
     },
     {
@@ -133,38 +133,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "",
-      "email": ""
-    },
-    {
-      "id": "cgp_0aa74362ed",
-      "company_name": "FINANCIERE SAINT LAMBERT",
-      "city": "Paris",
-      "department": "75",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "",
-      "email": ""
-    },
-    {
-      "id": "cgp_906863b7c6",
-      "company_name": "FRAMATONG CGP",
-      "city": "Paris",
-      "department": "75",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33146220222",
       "email": ""
     },
     {
@@ -178,38 +148,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "",
-      "email": ""
-    },
-    {
-      "id": "cgp_0c541e5a43",
-      "company_name": "SPORTVISOR PRIVATE OFFICE",
-      "city": "Paris",
-      "department": "75",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33749347978",
-      "email": ""
-    },
-    {
-      "id": "cgp_53b007b0b3",
-      "company_name": "LP WEALTH",
-      "city": "Sartrouville",
-      "department": "78",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33777963033",
       "email": ""
     },
     {
@@ -223,7 +163,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33143971155",
       "email": ""
     },
@@ -238,8 +178,23 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33231869515",
+      "email": ""
+    },
+    {
+      "id": "cgp_dc737eea35",
+      "company_name": "ADONYA FINANCES",
+      "city": "Dijon",
+      "department": "21",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-01",
+      "phone": "",
       "email": ""
     },
     {
@@ -253,7 +208,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33380780672",
       "email": ""
     },
@@ -268,23 +223,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33678821214",
-      "email": ""
-    },
-    {
-      "id": "cgp_f341b6f386",
-      "company_name": "TERRENCIA PATRIMOINE",
-      "city": "Auch",
-      "department": "32",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33631147295",
       "email": ""
     },
     {
@@ -298,23 +238,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-11-23",
+      "first_seen": "2026-12-01",
       "phone": "+33663043294",
-      "email": ""
-    },
-    {
-      "id": "cgp_b1f3478438",
-      "company_name": "ALPHA PATRIMOINE ET CONSEILS",
-      "city": "Jaunay Marigny - Jaunay Clan",
-      "department": "86",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-11-23",
-      "phone": "+33625265143",
       "email": ""
     }
   ]

@@ -1,12 +1,12 @@
 {
-  "total_members": 10317,
+  "total_members": 10395,
   "new_today": 0,
-  "new_this_week": 19,
-  "new_this_month": 153,
+  "new_this_week": 78,
+  "new_this_month": 222,
   "by_association": {
     "anacofi": 3136,
-    "cncef": 4832,
-    "cncgp": 2661,
+    "cncef": 4904,
+    "cncgp": 2667,
     "ucgp": 63,
     "leaders_league": 34,
     "registre": 5,
@@ -14,24 +14,24 @@
     "affo": 20
   },
   "by_activity": {
-    "CIF": 7236,
-    "COA": 4149,
-    "IOBSP": 1919,
-    "Immobilier": 990
+    "CIF": 7249,
+    "COA": 4202,
+    "IOBSP": 1948,
+    "Immobilier": 993
   },
   "by_department": {
-    "75": 1674,
+    "75": 1675,
     "69": 536,
     "92": 462,
     "33": 406,
-    "31": 400,
-    "13": 369,
-    "44": 321,
+    "31": 401,
+    "13": 370,
+    "44": 322,
     "06": 306,
     "78": 279,
     "34": 264,
     "59": 230,
-    "38": 228,
+    "38": 229,
     "67": 198,
     "37": 185,
     "83": 177,
@@ -45,27 +45,27 @@
   "scrape_status": {
     "cncgp": {
       "status": "success",
-      "count": 2713,
-      "timestamp": "2026-11-23T23:37:45.691587+00:00",
-      "duration_s": 533.3
+      "count": 2715,
+      "timestamp": "2026-12-01T01:12:56.236952+00:00",
+      "duration_s": 537.8
     },
     "cncef": {
       "status": "success",
-      "count": 4769,
-      "timestamp": "2026-11-23T23:20:21.071006+00:00",
-      "duration_s": 1043.5
+      "count": 4731,
+      "timestamp": "2026-12-01T00:55:32.415437+00:00",
+      "duration_s": 1043.0
     },
     "anacofi": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-11-23T23:19:15.400445+00:00",
-      "duration_s": 3.9
+      "timestamp": "2026-12-01T00:54:51.861422+00:00",
+      "duration_s": 4.1
     },
     "affo": {
       "status": "success",
       "count": 20,
-      "timestamp": "2026-11-23T23:19:15.400445+00:00",
-      "duration_s": 1.5
+      "timestamp": "2026-12-01T00:54:51.861422+00:00",
+      "duration_s": 1.8
     },
     "registre_manual": {
       "status": "success",
@@ -80,9 +80,9 @@
     },
     "datagouv_enrich": {
       "status": "success",
-      "timestamp": "2026-11-23T23:47:42.286442+00:00",
-      "missing_creation_date": 2332,
-      "purged_closed": 87
+      "timestamp": "2026-12-01T01:22:31.904587+00:00",
+      "missing_creation_date": 2401,
+      "purged_closed": 10
     },
     "registre_recent": {
       "status": "disabled",
@@ -91,9 +91,9 @@
     },
     "contacts_enrich": {
       "status": "success",
-      "timestamp": "2026-11-23T23:57:13.824273+00:00",
-      "websites": 485,
-      "emails": 7443
+      "timestamp": "2026-12-01T01:37:48.467697+00:00",
+      "websites": 488,
+      "emails": 7446
     },
     "closed_cleanup": {
       "status": "success",
@@ -102,9 +102,9 @@
     },
     "cncef_detail_enrich": {
       "status": "success",
-      "timestamp": "2026-11-23T23:57:08.720736+00:00",
-      "fixed": 4
+      "timestamp": "2026-12-01T01:36:35.001654+00:00",
+      "fixed": 72
     }
   },
-  "last_updated": "2026-11-23T23:57:13.824273+00:00"
+  "last_updated": "2026-12-01T01:37:48.467697+00:00"
 }
