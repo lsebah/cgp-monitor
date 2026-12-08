@@ -1,52 +1,7 @@
 {
-  "last_updated": "2026-12-01",
-  "count": 16,
+  "last_updated": "2026-12-08",
+  "count": 15,
   "new_members": [
-    {
-      "id": "cgp_545682323a",
-      "company_name": "ROUIB'INVEST",
-      "city": "Aix-En-Provence",
-      "department": "13",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-12-01",
-      "phone": "+33767403439",
-      "email": ""
-    },
-    {
-      "id": "cgp_f5cd73c49a",
-      "company_name": "AJ CABINET DE CONSEIL ASSURANCE ET EPARGNE",
-      "city": "Goutevernisse",
-      "department": "31",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-12-01",
-      "phone": "+33628657292",
-      "email": ""
-    },
-    {
-      "id": "cgp_0eae7a7fb7",
-      "company_name": "LOUIS BENIGNI",
-      "city": "Saint-Mury-Monteymond",
-      "department": "38",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-12-01",
-      "phone": "+33781938565",
-      "email": ""
-    },
     {
       "id": "cgp_a5802d7119",
       "company_name": "CYRUS CONSEIL NANTES",
@@ -58,23 +13,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33679012230",
-      "email": ""
-    },
-    {
-      "id": "cgp_c40a2564c4",
-      "company_name": "OLTIMA PARTICIPATIONS",
-      "city": "Le Pouliguen",
-      "department": "44",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-12-01",
-      "phone": "+33632655616",
       "email": ""
     },
     {
@@ -88,7 +28,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33680598611",
       "email": ""
     },
@@ -103,13 +43,13 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33472983838",
       "email": ""
     },
     {
-      "id": "cgp_0f6b2ad52a",
-      "company_name": "CERES CAPITAL",
+      "id": "cgp_948a38057e",
+      "company_name": "ATENOM CONSEIL",
       "city": "Paris",
       "department": "75",
       "activities": [
@@ -118,8 +58,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
-      "phone": "+33695262023",
+      "first_seen": "2026-12-08",
+      "phone": "+33669966677",
       "email": ""
     },
     {
@@ -133,7 +73,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "",
       "email": ""
     },
@@ -148,8 +88,53 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "",
+      "email": ""
+    },
+    {
+      "id": "cgp_e96d93f41b",
+      "company_name": "TRUNK CAPITAL",
+      "city": "Paris",
+      "department": "75",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-08",
+      "phone": "+33695979476",
+      "email": ""
+    },
+    {
+      "id": "cgp_26c221f903",
+      "company_name": "WENINVEST",
+      "city": "Paris",
+      "department": "75",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-08",
+      "phone": "+33613169005",
+      "email": ""
+    },
+    {
+      "id": "cgp_9ab0ae47fc",
+      "company_name": "ALIX PARENT SARL",
+      "city": "Boulogne-Billancourt",
+      "department": "92",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-08",
+      "phone": "+33604529317",
       "email": ""
     },
     {
@@ -163,7 +148,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33143971155",
       "email": ""
     },
@@ -178,23 +163,8 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33231869515",
-      "email": ""
-    },
-    {
-      "id": "cgp_dc737eea35",
-      "company_name": "ADONYA FINANCES",
-      "city": "Dijon",
-      "department": "21",
-      "activities": [
-        "CIF"
-      ],
-      "associations": [
-        "cncgp"
-      ],
-      "first_seen": "2026-12-01",
-      "phone": "",
       "email": ""
     },
     {
@@ -208,7 +178,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33380780672",
       "email": ""
     },
@@ -223,8 +193,23 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33678821214",
+      "email": ""
+    },
+    {
+      "id": "cgp_55e6ead145",
+      "company_name": "IDF CONSEIL",
+      "city": "Muntzenheim",
+      "department": "68",
+      "activities": [
+        "CIF"
+      ],
+      "associations": [
+        "cncgp"
+      ],
+      "first_seen": "2026-12-08",
+      "phone": "",
       "email": ""
     },
     {
@@ -238,7 +223,7 @@
       "associations": [
         "cncgp"
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-08",
       "phone": "+33663043294",
       "email": ""
     }
