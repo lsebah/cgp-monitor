@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-11T00:51:46.074507+00:00",
+  "checked_at": "2026-12-15T13:14:00.716638+00:00",
   "checks": [
     {
       "name": "freshness",
       "ok": true,
-      "detail": "last_updated=2026-12-08T01:47:56 (il y a 3.0 j, max 8)"
+      "detail": "last_updated=2026-12-15T10:17:09 (il y a 0.1 j, max 8)"
     },
     {
       "name": "total_members",
       "ok": true,
-      "detail": "10338 membres (attendu 8000-15000)"
+      "detail": "10410 membres (attendu 8000-15000)"
     },
     {
       "name": "floor_cncgp",
@@ -20,7 +20,7 @@
     {
       "name": "floor_cncef",
       "ok": true,
-      "detail": "cncef=4842 (plancher 2800)"
+      "detail": "cncef=4915 (plancher 2800)"
     },
     {
       "name": "floor_anacofi",
@@ -30,7 +30,7 @@
     {
       "name": "stats_coherence",
       "ok": true,
-      "detail": "stats=10338 vs members=10338"
+      "detail": "stats=10410 vs members=10410"
     },
     {
       "name": "unique_ids",
