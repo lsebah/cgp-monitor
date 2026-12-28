@@ -1,11 +1,11 @@
 {
-  "total_members": 10342,
+  "total_members": 10400,
   "new_today": 0,
-  "new_this_week": 4,
-  "new_this_month": 39,
+  "new_this_week": 59,
+  "new_this_month": 83,
   "by_association": {
     "anacofi": 3136,
-    "cncef": 4847,
+    "cncef": 4905,
     "cncgp": 2672,
     "ucgp": 63,
     "leaders_league": 34,
@@ -14,10 +14,10 @@
     "affo": 20
   },
   "by_activity": {
-    "CIF": 7257,
-    "COA": 4162,
-    "IOBSP": 1930,
-    "Immobilier": 993
+    "CIF": 7263,
+    "COA": 4207,
+    "IOBSP": 1950,
+    "Immobilier": 995
   },
   "by_department": {
     "75": 1678,
@@ -46,26 +46,26 @@
     "cncgp": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T21:03:55.924047+00:00",
-      "duration_s": 1526.0
+      "timestamp": "2026-12-28T22:13:46.184516+00:00",
+      "duration_s": 1492.1
     },
     "cncef": {
       "status": "success",
-      "count": 4692,
-      "timestamp": "2026-12-21T20:46:01.425289+00:00",
-      "duration_s": 1073.7
+      "count": 4539,
+      "timestamp": "2026-12-28T21:57:40.794918+00:00",
+      "duration_s": 964.3
     },
     "anacofi": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T20:45:13.231705+00:00",
-      "duration_s": 4.5
+      "timestamp": "2026-12-28T21:56:33.438088+00:00",
+      "duration_s": 4.0
     },
     "affo": {
       "status": "success",
       "count": 20,
-      "timestamp": "2026-12-21T20:45:13.231705+00:00",
-      "duration_s": 2.5
+      "timestamp": "2026-12-28T21:56:33.438088+00:00",
+      "duration_s": 1.8
     },
     "registre_manual": {
       "status": "success",
@@ -80,9 +80,9 @@
     },
     "datagouv_enrich": {
       "status": "success",
-      "timestamp": "2026-12-21T21:30:02.548417+00:00",
-      "missing_creation_date": 2336,
-      "purged_closed": 69
+      "timestamp": "2026-12-28T22:39:41.870697+00:00",
+      "missing_creation_date": 2392,
+      "purged_closed": 0
     },
     "registre_recent": {
       "status": "disabled",
@@ -91,7 +91,7 @@
     },
     "contacts_enrich": {
       "status": "success",
-      "timestamp": "2026-12-21T21:41:18.311289+00:00",
+      "timestamp": "2026-12-28T22:48:31.628034+00:00",
       "websites": 490,
       "emails": 7449
     },
@@ -102,9 +102,9 @@
     },
     "cncef_detail_enrich": {
       "status": "success",
-      "timestamp": "2026-12-21T21:41:16.413647+00:00",
-      "fixed": 1
+      "timestamp": "2026-12-28T22:47:32.053509+00:00",
+      "fixed": 57
     }
   },
-  "last_updated": "2026-12-21T21:41:18.311289+00:00"
+  "last_updated": "2026-12-28T22:48:31.628034+00:00"
 }
