@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-29T00:53:01.372975+00:00",
+  "checked_at": "2026-12-31T15:52:33.261633+00:00",
   "checks": [
     {
       "name": "freshness",
       "ok": true,
-      "detail": "last_updated=2026-12-28T22:48:31 (il y a 0.1 j, max 8)"
+      "detail": "last_updated=2026-12-28T22:48:31 (il y a 2.7 j, max 8)"
     },
     {
       "name": "total_members",
